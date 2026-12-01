@@ -1,0 +1,270 @@
+.links {
+    text-align:center;
+    font-size: large;
+    margin-top: 32px;
+    margin-left:125px;
+     cursor: pointer;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    
+}
+
+.header_container {
+    display: flex;
+     align-items: center;
+    justify-content: space-between;
+    background-color: white;
+    position: sticky;
+    top:0;
+    z-index: 1000;
+    
+}
+
+.main_container {
+    display: flex;
+    justify-content:space-between;
+    align-items: flex-start;
+    gap: 40px;
+}
+
+.link1 {
+    margin-right:65px;
+    font-size: x-large;
+    margin-left: 45px;
+  
+}
+
+
+.link2 {
+    margin-right:65px;
+    font-size: x-large;
+}
+
+.link3 {
+    margin-right:65px;
+    font-size: x-large;
+}
+
+.link4 {
+    margin-right:25px;
+    font-size: x-large;
+    font-weight: bolder;
+    
+}
+
+.link5 {
+    margin-right:30px;
+    font-size: x-large;
+    font-weight: bolder;
+    
+}
+
+
+.button1 {
+    size-adjust: inherit;
+    height:60px;
+    width:300px;
+    background-color:orangered;
+    color:white;
+    border:none;
+    border-radius: 5px;
+    font-family:'Times New Roman', Times, serif;
+      cursor: pointer;
+     font-size:x-large;
+     font-weight: bold;
+     margin-right: 50px;
+}
+
+
+.links a {
+    color:black;
+    text-decoration: none;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    
+}
+
+.links a:hover {
+    text-decoration:underline;
+    text-underline-offset: 10px;
+    text-decoration-color:lightgray;
+    text-decoration-thickness: 3px;
+    
+}
+
+
+#contact {
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+    padding: 40px;
+}
+
+#contact_left {
+    width: 45%;
+    border-left: 5px solid orangered;
+    padding-left: 20px;
+}
+
+#contact_left h5 {
+    color: orangered;
+    font-size: large;
+}
+
+#contact_left h1 {
+    font-size: 45px;
+    font-weight: bolder;
+    margin-bottom: 25px;
+}
+
+#contact_left p {
+    font-size: large;
+    margin-bottom: 25px;
+}
+
+#contact_left h3 {
+    font-weight: bold;
+    margin-top: 30px;
+}
+
+#contact_right {
+    width: 45%;
+    background-color: lightgray;
+    padding: 30px;
+}
+
+#contact_right h2 {
+    font-weight: bold;
+}
+
+#contact_right form {
+    display: flex;
+    flex-direction: column;
+}
+
+#contact_right label {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+#contact_right input {
+    height: 35px;
+    padding: 5px;
+}
+
+#contact_right select {
+    height: 40px;
+}
+
+#contact_right textarea {
+    height: 100px;
+    padding: 5px;
+}
+
+#contact_right button {
+    margin-top: 20px;
+    height: 45px;
+    background-color: orangered;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+@media screen and (max-width: 800px) {
+
+    #contact {
+        flex-direction: column;
+    }
+
+    #contact_left {
+        width: auto;
+    }
+
+    #contact_right {
+        width: auto;
+    }
+
+}
+
+
+#orange_contact {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    background-color: #c94308;
+    color: white;
+    padding: 30px;
+}
+
+.contact_text h1 {
+    font-size: 38px;
+    margin-bottom: 0;
+}
+
+.contact_text p {
+    margin-top: 5px;
+}
+
+#phone_number {
+    font-size: 42px;
+    letter-spacing: 3px;
+}
+
+#quote_button {
+    background-color: white;
+    color: #c94308;
+    text-decoration: none;
+    padding: 18px 28px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+
+
+#footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 30px;
+    background-color: #1e1e1e;
+    color: white;
+    padding: 50px 20px;
+}
+
+.footer_column {
+    width: 20%;
+}
+
+.footer_column h1 {
+    font-size: 38px;
+}
+
+.footer_column h4 {
+    color: #d94716;
+    letter-spacing: 2px;
+}
+
+.footer_column p {
+    color: #ccc;
+    line-height: 1.5;
+}
+
+#footer_bottom {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid #444;
+    margin-top: 20px;
+    padding-top: 15px;
+    color: #ccc;
+    font-size: 13px;
+}
+
+
+
+
+
+
+
+
+html {
+    background-color:rgb(237, 236, 236);
+}
